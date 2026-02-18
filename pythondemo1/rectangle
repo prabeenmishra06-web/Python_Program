@@ -1,0 +1,7 @@
+l=float(input("enter the length"))
+b=float(input("enter the breadth"))
+a=("l*b")
+print("enter area=",a)
+
+p=2(l+b)
+print("enter the perimeter=",p)

@@ -1,0 +1,11 @@
+print("enter p ")
+p=int(input())
+print("enter r")
+r=float(input())
+print("enter time ")
+t=int(input())
+si=p*r*t/100
+print("principle =",p)
+print("rate=",r)
+print("time=",t)
+print("interest=",si)

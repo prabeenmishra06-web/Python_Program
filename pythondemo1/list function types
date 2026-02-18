@@ -1,0 +1,13 @@
+| Function    | Use                       |
+| ----------- | ------------------------- |
+| `append()`  | Add one item at the end   |
+| `extend()`  | Add multiple items        |
+| `insert()`  | Insert item at a position |
+| `remove()`  | Remove a value            |
+| `pop()`     | Remove item using index   |
+| `clear()`   | Remove all items          |
+| `index()`   | Find position of item     |
+| `count()`   | Count occurrences         |
+| `sort()`    | Sort the list             |
+| `reverse()` | Reverse the list          |
+| `copy()`    | Copy the list             |
